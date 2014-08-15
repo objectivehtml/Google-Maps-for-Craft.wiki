@@ -141,3 +141,26 @@ It's important to realize that the majority of the these tags are merely generat
 		// Google Maps API
 		options: {}
 	}
+
+## Polygon
+
+`craft.googleMaps.polygon` allows you to add polygons to an instantiated map. All the [polygon options](https://developers.google.com/maps/documentation/javascript/reference#PolygonOptions) are supported by the Google Maps API.
+
+`{{ craft.googleMaps.polygon('map', [[0, 0], [0, 10], [10, 10], [10, 0]], {options: {strokeColor: 'red'}}) }}`
+
+#### Properties
+
+- **id** - Your map's id
+- **coords** - An array of coordinates to be used a points in the polygon
+- **data** - The data object used to instantiate a `GoogleMaps.Polygon` object. 
+
+#### Complete Data Object
+
+	{
+		// Extend the bounds of the map to include this marker?
+		fitBounds: true,
+
+		// Additional polygon options to be used provided by the 
+		// Google Maps API
+		options: {}
+	}
