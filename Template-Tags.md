@@ -8,10 +8,10 @@ It's important to realize that the majority of the these tags are merely generat
 2. [Data](#data)
 3. [Geocode](#geocode)
 4. [Map](#map)
-5. [Map Data Model](#mapDataModel)
+5. [Map Data Model](#map-data-model)
 6. [Marker](#marker)
 7. [Polygon](#polygon)
-8. [Static Map](#staticMap)
+8. [Static Map](#static-map)
 9. [Zoom](#zoom)
 
 ## Center
