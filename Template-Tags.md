@@ -137,6 +137,7 @@ It's important to realize that the majority of the these tags are merely generat
 		// Extend the bounds of the map to include this marker?
 		fitBounds: true,
 
-		// Additional marker options to be used provided by the Google Maps API
+		// Additional marker options to be used provided by the 
+		// Google Maps API
 		options: {}
 	}
