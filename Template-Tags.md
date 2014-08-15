@@ -178,32 +178,32 @@ It's important to realize that the majority of the these tags are merely generat
 
 #### Complete Options Object
 
-{
-	// The map's center coordinate. By default, the center
-	// is automatically calculated based on the markers on
-	// the map
-	center: false,
+	{
+		// The map's center coordinate. By default, the center
+		// is automatically calculated based on the markers on
+		// the map
+		center: false,
 
-	// The image format that is returned (png|jped|gif)
-	format: 'png',
+		// The image format that is returned (png|jped|gif)
+		format: 'png',
 
-	// The maptype that is used (roadmap|satellite|terrain|hybrid)
-	maptype: 'roadmap',
+		// The maptype that is used (roadmap|satellite|terrain|hybrid)
+		maptype: 'roadmap',
 
-	// An array of GoogleMaps_MarkerModel objects
-	markers: [],
+		// An array of GoogleMaps_MarkerModel objects
+		markers: [],
 
-	// The map's scale (1|2)
-	scale: 1,
+		// The map's scale (1|2)
+		scale: 1,
 
-	// The map's custom style options
-	style: false,
+		// The map's custom style options
+		style: false,
 
-	// The map's zoom level. Zoom is automatically calculated based
-	// on the markers on the map.
+		// The map's zoom level. Zoom is automatically calculated based
+		// on the markers on the map.
 
-	zoom: false
-}
+		zoom: false
+	}
 
 ## Zoom
 
