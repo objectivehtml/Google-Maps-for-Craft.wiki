@@ -39,6 +39,23 @@ It's important to realize that the majority of the these tags are merely generat
 - **id** - Your map's id
 - **data** - A valid `GoogleMaps_MapDataModel`
 
+## Geocode
+
+`craft.googleMaps.geocode` allows you to geocode data using the server-side geocoder (vs. using a client-side geocoder with JavaScript). You can use this data to loop through it and output whatever you need in your template. A [Geocode Response Object](https://developers.google.com/maps/documentation/javascript/geocoding#GeocodingResponses) will be returned.
+
+	{% set response = craft.googleMaps.geocode('Texas') %}
+
+	{% if response.status == 'OK' %}
+
+		{% for result in response.results %}
+			<p>{{ result.geometry.location.lat}} {{ result.geometry.location.lng}}</p>
+		{% endfor %}
+
+	{% endif %}
+
+#### Parameters
+
+- **address** - An address string to geocode
 
 
 
