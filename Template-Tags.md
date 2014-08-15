@@ -1,6 +1,6 @@
 # Template Tags
 
-### Table of Content
+### Table of Contents
 
 It's important to realize that the majority of the these tags are merely generating JavaScript and adding it to the DOM. If additional customization is required that is outside the scope of these tags, you can always interact with your maps directly using JavaScript.
 
