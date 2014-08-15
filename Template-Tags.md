@@ -148,7 +148,7 @@ It's important to realize that the majority of the these tags are merely generat
 
 `{{ craft.googleMaps.polygon('map', [[0, 0], [0, 10], [10, 10], [10, 0]], {options: {strokeColor: 'red'}}) }}`
 
-#### Properties
+#### Parameters
 
 - **id** - Your map's id
 - **coords** - An array of coordinates to be used a points in the polygon
@@ -164,3 +164,54 @@ It's important to realize that the majority of the these tags are merely generat
 		// Google Maps API
 		options: {}
 	}
+
+## Static Map
+
+`craft.googleMaps.staticMap` will generate a static map in the template. The map will be cached in the `craft/storage/googlemaps/static` directory, and then the cached map will be used to avoid subsequent requests to the API (thus dramatically speeding up page load times).
+
+`{{ craft.googleMaps.staticMap(entry.map, {width: 300, height: 200}) }}`
+
+#### Parameters
+
+- **data** - This must be an instance of `GoogleMaps_MapDataModel` or `GoogleMaps_StaticMapModel`
+- **options** - The data object used to generate the map. These values come directory from the [Static Maps API](https://developers.google.com/maps/documentation/staticmaps/#URL_Parameters)
+
+#### Complete Options Object
+
+{
+	// The map's center coordinate. By default, the center
+	// is automatically calculated based on the markers on
+	// the map
+	center: false,
+
+	// The image format that is returned (png|jped|gif)
+	format: 'png',
+
+	// The maptype that is used (roadmap|satellite|terrain|hybrid)
+	maptype: 'roadmap',
+
+	// An array of GoogleMaps_MarkerModel objects
+	markers: [],
+
+	// The map's scale (1|2)
+	scale: 1,
+
+	// The map's custom style options
+	style: false,
+
+	// The map's zoom level. Zoom is automatically calculated based
+	// on the markers on the map.
+
+	zoom: false
+}
+
+## Zoom
+
+`craft.googleMaps.zoom` will dynamically zoom the map to a defined value.
+
+`craft.googleMaps.zoom('yourMapId', 12)`
+
+#### Parameters
+
+- **id** - The maps' id
+- **level** The zoom level (1-20)
