@@ -7,17 +7,30 @@ It's important to realize that the majority of the these tags are merely generat
 1. [Center](#center)
 2. [Data](#data)
 3. [Geocode](#geocode)
-4. Map
-5. Map Data Model
-6. Marker
-7. Polygon
-8. Static Map
-9. Zoom
+4. [Map](#map)
+5. [Map Data Model](#mapDataModel)
+6. [Marker](#marker)
+7. [Polygon](#polygon)
+8. [Static Map](#staticMap)
+9. [Zoom](#zoom)
 
 ## Center
 
 `craft.googleMaps.center` allows you to center a map with a template tag after it has been initialized. The tag is polymorphic in that is allows you to pass a coordinate or an address string. If an address string is passed, the string is geocoded and the first returned result will be used to center the map.
 
-`craft.googleMaps.center('yourMapId', 40, -86)`
+#### Parameters
+
+- **id** - Your map's id
+- **lat** - The lat coordinate or address string
+- **lng** - The lng coordinate (if not passing an address string)
 
 `craft.googleMaps.center('yourMapId', 40, -86)`
+
+`craft.googleMaps.center('yourMapId', 'Miami, Florida')`
+
+## Data
+
+`craft.googleMaps.data` will add your field type data to an instantiated Google Map.
+
+
+
