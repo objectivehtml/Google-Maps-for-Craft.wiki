@@ -4,9 +4,9 @@
 
 It's important to realize that the majority of the these tags are merely generating JavaScript and adding it to the DOM. If additional customization is required that is outside the scope of these tags, you can always interact with your maps directly using JavaScript.
 
-1. Center
-2. Data
-3. Geocode
+1. [Center](#center)
+2. [Data](#data)
+3. [Geocode](#geocode)
 4. Map
 5. Map Data Model
 6. Marker
