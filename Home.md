@@ -2,7 +2,7 @@
 
 ### Overview
 
-Google Maps for Craft is a complete geolocation toolkit that interfaces with the [Google Maps API](https://developers.google.com/maps/web/). Google Maps for Craft provides a robust framework that provides you with the tools for you to build your maps, geocoding, add markers, searches, and much more in any way you desire. And best of all, Google Maps for Craft is build by the same people that built [Google Maps for ExpressionEngine](https://objectivehtml.com/google-maps), so you can be sure you are getting something that is reliable and will stand the test of time.
+Google Maps for Craft is a complete geolocation toolkit that interfaces with the [Google Maps API](https://developers.google.com/maps/web/). Google Maps for Craft provides a robust framework that provides you with the tools for you to build your maps, geocoding, add markers, searches, and much more in any way you desire. And best of all, Google Maps for Craft is built by the same people that built [Google Maps for ExpressionEngine](https://objectivehtml.com/google-maps), so you can be sure you are getting something that is reliable and will stand the test of time.
 
 ### Features
 
