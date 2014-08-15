@@ -57,6 +57,21 @@ It's important to realize that the majority of the these tags are merely generat
 
 - **address** - An address string to geocode
 
+## Map
 
+`craft.googleMaps.map` will generate a JavaScript map in the DOM automatically. The map tag accepts all the native [map options](https://developers.google.com/maps/documentation/javascript/reference#MapOptions) in addition to a few provided by the plugin.
 
+	{% set options = {
+		id: 'yourMapId', 
+		width: '400px', 
+		height: '300px',
+		someMapParamHere: 'some value',
+	} %}
 
+	{{ craft.googleMaps.map(options) }}
+
+#### Parameters
+
+- **id** - An valid JavaScript variable name which will be used as a global variable to store the `GoogleMaps.Map` object.
+- **width** - The map's width. Can be pixel or percentage, but must be passed as a string.
+- **height** - The map's height. Can be pixel or percentage, but must be passed as a string.
