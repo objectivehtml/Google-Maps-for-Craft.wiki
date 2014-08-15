@@ -97,6 +97,46 @@ It's important to realize that the majority of the these tags are merely generat
 
 #### Parameters
 
-- **id** - An valid JavaScript variable name which will be used as a global variable to store the `GoogleMaps.Map` object.
-- **width** - The map's width. Can be pixel or percentage, but must be passed as a string.
-- **height** - The map's height. Can be pixel or percentage, but must be passed as a string.
+- **data** - The data object used to instantiate a `GoogleMaps_MapDataModel` object. 
+
+## Marker
+
+`craft.googleMaps.marker` will add a new marker to an instantiated map. In addition to the native parameters, you can pass all the supported [marker options](https://developers.google.com/maps/documentation/javascript/reference#MarkerOptions) provided by the Google Maps API.
+
+`craft.googleMaps.marker('yourMapId', {address: 'Some Address', options: {someOption: 'some value'}});
+
+#### Parameters
+
+- **id** - Your map's id
+- **data** - The data object used to instantiate a `GoogleMaps.Marker` object. 
+
+#### Complete Data Object
+
+	{
+		// The marker's infowindow content
+		content: false,
+
+		// The marker's latitude (if applicable)
+		latitude: false,
+
+		// The marker's longitude (if applicable)
+		longitude: false,
+
+		// The marker's address (if applicable)
+		address: false,
+
+		// close existing infowindows when the infowindow is triggered
+		closeInfoWindows: true,
+
+		// The trigger to open an infowindow (default is click)
+		infoWindowTrigger: 'click',
+
+		// Open the infowindow when the infowindow event is triggered?
+		openInfoWindowOnTrigger: true,
+
+		// Extend the bounds of the map to include this marker?
+		fitBounds: true,
+
+		// Additional marker options to be used provided by the Google Maps API
+		options: {}
+	}
