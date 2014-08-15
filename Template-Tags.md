@@ -75,3 +75,28 @@ It's important to realize that the majority of the these tags are merely generat
 - **id** - An valid JavaScript variable name which will be used as a global variable to store the `GoogleMaps.Map` object.
 - **width** - The map's width. Can be pixel or percentage, but must be passed as a string.
 - **height** - The map's height. Can be pixel or percentage, but must be passed as a string.
+
+## Map Data Model
+
+`craft.googleMaps.mapDataModel` will accept data in the form of an object and use it to instantiate a `GoogleMaps_MapDataModel` object. This tag is useful to generate your own models that can be used in other tags that require these models passed as parameters.
+
+	{% set mapData = craft.googleMaps.mapDataModel({
+			markers: [{
+				title: 'Texas',
+				address: 'Texas'
+			},{
+				title: 'Florida',
+				address: 'Florida'
+			},{
+				title: 'Some Random Place',
+				lat: 67.510245,
+				lng: -86.021041
+			}]
+		})
+	%}
+
+#### Parameters
+
+- **id** - An valid JavaScript variable name which will be used as a global variable to store the `GoogleMaps.Map` object.
+- **width** - The map's width. Can be pixel or percentage, but must be passed as a string.
+- **height** - The map's height. Can be pixel or percentage, but must be passed as a string.
