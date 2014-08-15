@@ -199,8 +199,8 @@ It's important to realize that the majority of the these tags are merely generat
 		// The map's custom style options
 		style: false,
 
-		// The map's zoom level. Zoom is automatically calculated based
-		// on the markers on the map.
+		// The map's zoom level. Zoom is automatically calculated
+		// based on the markers on the map.
 
 		zoom: false
 	}
