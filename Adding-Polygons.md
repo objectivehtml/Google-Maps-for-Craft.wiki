@@ -4,4 +4,11 @@ Adding polygons is currently only available in a template or directly with JavaS
 
 ### Example
 
-    {{ craft.googleMaps.polygon('map', [[0, 0], [0, 10], [10, 10], [10, 0]], {strokeColor: 'red'}) }}
+	{% set points = [
+		[0, 0],
+		[0, 10],
+		[10, 10],
+		[10, 0]
+	] %}
+
+	{{ craft.googleMaps.polygon('map', points, {strokeColor: 'red'}) }}
