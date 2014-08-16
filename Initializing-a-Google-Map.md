@@ -1,5 +1,8 @@
+### Overview
+
 Google Maps can be initialize right from a template or manually with JavaScript. If you use the template tags to initialize the map and add markers just know that it's really just generating the JavaScript for you. If you need to interact with the map in a custom way, you can do so by accessing the global variable (the name of you map).
 
+### Example
 
 	{% set options = {
 		id: 'map', 
