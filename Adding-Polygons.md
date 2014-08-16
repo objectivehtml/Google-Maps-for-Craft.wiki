@@ -4,6 +4,20 @@ Adding polygons is currently only available in a template or directly with JavaS
 
 ### Example
 
+	{% set options = {
+		id: 'map', 
+		width: '400px', 
+		height: '300px',
+		center: 'The Florida Keys',
+		options: {
+			disableDoubleClickZoom: true,
+			maxZoom: 10
+		}
+	} %}
+
+	{{ craft.googleMaps.map(options) }}
+
+
 	{% set points = [
 		[0, 0],
 		[0, 10],
