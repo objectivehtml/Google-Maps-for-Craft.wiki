@@ -17,7 +17,6 @@ Adding polygons is currently only available in a template or directly with JavaS
 
 	{{ craft.googleMaps.map(options) }}
 
-
 	{% set points = [
 		[0, 0],
 		[0, 10],
