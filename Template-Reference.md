@@ -9,8 +9,9 @@ It's important to realize that the majority of the these tags are merely generat
 5. [Map Data Model](#map-data-model)
 6. [Marker](#marker)
 7. [Polygon](#polygon)
-8. [Static Map](#static-map)
-9. [Zoom](#zoom)
+8. [Polyline](#polyline)
+9. [Static Map](#static-map)
+10. [Zoom](#zoom)
 
 ## Center
 
@@ -145,6 +146,29 @@ It's important to realize that the majority of the these tags are merely generat
 `craft.googleMaps.polygon` allows you to add polygons to an instantiated map. All the [polygon options](https://developers.google.com/maps/documentation/javascript/reference#PolygonOptions) are supported by the Google Maps API.
 
 `{{ craft.googleMaps.polygon('map', [[0, 0], [0, 10], [10, 10], [10, 0]], {options: {strokeColor: 'red'}}) }}`
+
+#### Parameters
+
+- **id** - Your map's id
+- **coords** - An array of coordinates to be used a points in the polygon
+- **data** - The data object used to instantiate a `GoogleMaps.Polygon` object. 
+
+#### Complete Data Object
+
+	{
+		// Extend the bounds of the map to include this marker?
+		fitBounds: true,
+
+		// Additional polygon options to be used provided by the 
+		// Google Maps API
+		options: {}
+	}
+
+## Polyline
+
+`craft.googleMaps.polyline` allows you to add polylines to an instantiated map. All the [polyline options](https://developers.google.com/maps/documentation/javascript/reference#PolylineOptions) are supported by the Google Maps API.
+
+`{{ craft.googleMaps.polyline('map', [[0, 0], [0, 10], [10, 10], [10, 0]], {options: {strokeColor: 'red'}}) }}`
 
 #### Parameters
 
