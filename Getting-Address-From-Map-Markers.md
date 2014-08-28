@@ -4,7 +4,7 @@ Sometimes you need to be able to fetch the address for your markers for output w
 
 		{% for marker in entry.yourMapField.getMarkers() %}
 
-			{{ marker.getAddress() }}<br>
+			{{ marker.address }}<br>
 
 		{% endfor %}
 
