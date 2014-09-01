@@ -13,7 +13,7 @@ At times you may be required to output directions within a template dynamically.
 	{{ craft.googleMaps.map(options) }}
 
 	{% set response = craft.googleMaps.directions({
-		origin: 'Indianapolis, IN',
+		origin: 'Noblesville, IN',
 		destination: 'Florida',
 		waypoints: [
 			'Texas',
@@ -40,17 +40,18 @@ At times you may be required to output directions within a template dynamically.
 
 		{% for leg in route.legs %}
 
-		<p>Total Duration ({{ leg.duration.text }} - {{leg.distance.text}})</p>
+			<p>Total Duration ({{ leg.duration.text }} - {{leg.distance.text}})</p>
 
-		<p>
-			<b>Starting Address:</b> {{ leg.start_address }}<br>
-			<b>Ending Address:</b> {{ leg.end_address }}
-		</p>
+			<p>
+				<b>Starting Address:</b> {{ leg.start_address }}<br>
+				<b>Ending Address:</b> {{ leg.end_address }}
+			</p>
 
-		<ul>
-		{% for step in leg.steps %}
-			<li><p>{{ step.html_instructions | raw }}<br><em>({{ step.duration.text }} - {{ step.distance.text }})</em></p></li>
-		{% endfor %}
+			<ul>
+			{% for step in leg.steps %}
+				<li><p>{{ step.html_instructions | raw }}<br><em>({{ step.duration.text }} - {{ step.distance.text }})</em></p></li>
+			{% endfor %}
+			
 		</ul>
 		{% endfor %}
 
