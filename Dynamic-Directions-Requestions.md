@@ -13,7 +13,7 @@ At times you may be required to output directions within a template dynamically.
 	{{ craft.googleMaps.map(options) }}
 
 	{% set response = craft.googleMaps.directions({
-		origin: 'Noblesville, IN',
+		origin: 'Indianapolis, IN',
 		destination: 'Florida',
 		waypoints: [
 			'Texas',
