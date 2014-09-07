@@ -33,12 +33,7 @@ It's important to realize that the majority of the these tags are merely generat
 
 `craft.googleMaps.currentLocation` allows you to use the HTML5 Geolocation API to plot the user's current location on the map. You have full control over the icon, but the default will work fine with no options set. The markerOptions property should be [Marker Options](https://developers.google.com/maps/documentation/javascript/reference#MarkerOptions) from Google Maps. The circleOptions property should be [Circle Options](https://developers.google.com/maps/documentation/javascript/reference#CircleOptions) from Google Maps.
 
-`{{ craft.googleMaps.currentLocation('map', {
-	fitBounds: true,
-	markerOption: { ... },
-	circleOptions: { ... }
-}) }}`
-
+`{{ craft.googleMaps.currentLocation('map'}}`
 
 #### Parameters
 
