@@ -3,17 +3,17 @@
 It's important to realize that the majority of the these tags are merely generating JavaScript and adding it to the DOM. If additional customization is required that is outside the scope of these tags, you can always interact with your maps directly using JavaScript.
 
 1. [Center](#center)
-1. [Current Location](#center)
-2. [Data](#data)
-3. [Geocode](#geocode)
-4. [Map](#map)
-5. [Map Data Model](#map-data-model)
-6. [Marker](#marker)
-7. [Polygon](#polygon)
-8. [Polyline](#polyline)
-9. [Route](#route)
-10. [Static Map](#static-map)
-11. [Zoom](#zoom)
+2. [Current Location](#center)
+3. [Data](#data)
+4. [Geocode](#geocode)
+5. [Map](#map)
+6. [Map Data Model](#map-data-model)
+7. [Marker](#marker)
+8. [Polygon](#polygon)
+9. [Polyline](#polyline)
+10. [Route](#route)
+11. [Static Map](#static-map)
+12. [Zoom](#zoom)
 
 ## Center
 
