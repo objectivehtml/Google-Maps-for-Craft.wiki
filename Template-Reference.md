@@ -40,7 +40,7 @@ It's important to realize that the majority of the these tags are merely generat
 - **id** - Your map's id
 - **options** - And object to various options
 
-#### Complete Data Object
+#### Complete Options Object
 
 	{
 		// Extend the bounds of the map to include this marker?
