@@ -2,6 +2,8 @@
 
 Using the `currentLocation` tag it's easy to plot the user's current location. However, sometimes you need to be able to fetch data nearby a specific user once you have their geolocation data. If a user has a GPS, those coordinates are used. If not the IP will be used to attempt to get the address. First plot a map with the user's current location. Once you have this, you have access to the `CurrentLocation` and need to add a callback function. In this example, the callback function simply passes the user coordinates in the ajax requests and add the response to the DOM.
 
+### Example
+
 	{% set options = {
 		id: 'map', 
 		width: '400px', 
@@ -40,3 +42,22 @@ Using the `currentLocation` tag it's easy to plot the user's current location. H
 
 		});
 	</script>
+
+
+### Ajax Search Template
+
+	{% set query = craft.request.getParam('q') %}
+
+	{% set params = {
+		lat: craft.request.getParam('lat'),
+		lng: craft.request.getParam('lng'),
+		distance: 200
+	} %}
+
+	{% set entries = craft.entries.map(params).order('map_distance asc') %}
+
+	{% for entry in entries %}
+		
+		{{ craft.googleMaps.data('map', entry.map) }}
+
+	{% endfor %}
