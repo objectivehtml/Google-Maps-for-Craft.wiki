@@ -3,17 +3,18 @@
 It's important to realize that the majority of the these tags are merely generating JavaScript and adding it to the DOM. If additional customization is required that is outside the scope of these tags, you can always interact with your maps directly using JavaScript.
 
 1. [Center](#center)
-2. [Current Location](#current-location)
-3. [Data](#data)
-4. [Geocode](#geocode)
-5. [Map](#map)
-6. [Map Data Model](#map-data-model)
-7. [Marker](#marker)
-8. [Polygon](#polygon)
-9. [Polyline](#polyline)
-10. [Route](#route)
-11. [Static Map](#static-map)
-12. [Zoom](#zoom)
+2. [Circle](#circle)
+3. [Current Location](#current-location)
+4. [Data](#data)
+5. [Geocode](#geocode)
+6. [Map](#map)
+7. [Map Data Model](#map-data-model)
+8. [Marker](#marker)
+9. [Polygon](#polygon)
+10. [Polyline](#polyline)
+11. [Route](#route)
+12. [Static Map](#static-map)
+13. [Zoom](#zoom)
 
 ## Center
 
@@ -28,6 +29,39 @@ It's important to realize that the majority of the these tags are merely generat
 - **id** - Your map's id
 - **lat** - The lat coordinate or address string
 - **lng** - The lng coordinate (if not passing an address string)
+
+
+## Circle
+
+`craft.googleMaps.circle` allows you to add a circle to the specified map. The radius that is defined will be converted to meters using the `metric` option. The default `metric` for circles are in `feet`. [Full Reference of Circle Options](https://developers.google.com/maps/documentation/javascript/reference#CircleOptions)
+
+#### Parameters
+
+- **id** - Your map's id
+- **options** - The object of various options
+
+#### Complete Options Object
+
+	{
+		// Extend the bounds of the map to include this marker?
+		fitBounds: true,
+
+		// Additional circle options to be used provided by the 
+		// Google Maps API
+		options: {},
+
+		// Additional infowindow options to be used provided by the 
+		// Google Maps API
+		infowindowOptions: {},
+
+		// The circle's radius metric (default to feet)
+		// Valid values "feet", "miles", "meters", "kilometers"
+		metric: "feet",
+
+		// The circles radius will be converted to meters upon instantiation
+		radius: 100
+	}
+
 
 ## Current Location
 
