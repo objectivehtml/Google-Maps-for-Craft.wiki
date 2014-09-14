@@ -13,7 +13,11 @@ See the full API reference for all the available [map options](https://developer
 		center: 'The Florida Keys',
 		options: {
 			disableDoubleClickZoom: true,
-			maxZoom: 10
+			maxZoom: 10,
+			zoomControlOptions: {
+				position: 'google.maps.ControlPosition.LEFT_CENTER',
+				style: 'google.maps.ZoomControlStyle.LARGE'
+			}
 		}
 	} %}
 
