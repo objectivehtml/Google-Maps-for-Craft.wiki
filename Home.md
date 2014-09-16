@@ -20,8 +20,9 @@ Google Maps for Craft is a complete geolocation toolkit that interfaces with the
 10. Multiple Polygons per Field
 11. Multiple Polylines per Field
 12. Multiple Circles per Field
-13. Custom marker icons and infowindow content
-14. Full customizable polygons, polylines, and cirlces
+13. Multiple Ground Overlays (images) per Field
+14. Custom marker icons and infowindow content
+15. Full customizable polygons, polylines, circles, and ground overlays (images)
 15. Marker clustering
 16. Easy to use template tags
 17. No JavaScript required*
