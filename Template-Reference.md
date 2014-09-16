@@ -7,6 +7,7 @@ It's important to realize that the majority of the these tags are merely generat
 3. [Current Location](#current-location)
 4. [Data](#data)
 5. [Geocode](#geocode)
+5. [Ground Overlay](#ground-overlay)
 6. [Map](#map)
 7. [Map Data Model](#map-data-model)
 8. [Marker](#marker)
@@ -104,6 +105,38 @@ It's important to realize that the majority of the these tags are merely generat
 
 `craft.googleMaps.geocode` allows you to geocode data using the server-side geocoder (vs. using a client-side geocoder with JavaScript). You can use this data to loop through it and output whatever you need in your template. A [Geocode Response Object](https://developers.google.com/maps/documentation/javascript/geocoding#GeocodingResponses) will be returned.
 
+	{% set options = {
+		id: 'map', 
+		width: '400px', 
+		height: '300px'
+	} %}
+
+	{{ craft.googleMaps.map(options) }}
+
+	{{ craft.googleMaps.groundOverlay('map', {
+		content: 'this is some test content',
+		url: '/your/image/path.jpg',
+		options: {
+			opacity: 0.5,
+		},
+		sw: {
+			lat: 31.9685988,
+			lng: -99.9018131
+		},
+		ne: {
+			lat: 39.768403,
+			lng: -86.158068
+		}
+	}) }}
+
+#### Parameters
+
+- **address** - An address string to geocode
+
+## Ground Overlay
+
+`craft.googleMaps.groundOverlay` will add a new image that will overlay map tiles on a specified map. You will need the image URL along with the southwest and northwest coordinates.
+
 	{% set response = craft.googleMaps.geocode('Texas') %}
 
 	{% if response.status == 'OK' %}
@@ -116,7 +149,36 @@ It's important to realize that the majority of the these tags are merely generat
 
 #### Parameters
 
-- **address** - An address string to geocode
+- **id** - An valid JavaScript variable name which will be used as a global variable to store the `GoogleMaps.Map` object.
+- **options** - A data object with the options to instantiate the overlay
+
+#### Complete Data Object
+
+	{
+		// The overlay's infowindow content
+		content: false,
+
+		// The overlay's southwest coordinate
+		sw: {
+			lat: 0,
+			lng: 0
+		},
+
+		// The overlay's northeast coordinate
+		ne: {
+			lat: 0,
+			lng: 0
+		},
+
+		// Extend the bounds of the map to include this marker?
+		fitBounds: true,
+
+		// Additional overlay options to be used provided by the 
+		// Google Maps API
+		options: {
+			opacity: 1
+		}
+	}
 
 ## Map
 
