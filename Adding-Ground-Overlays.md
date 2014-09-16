@@ -14,7 +14,7 @@ Ground overlays are images that overlay map tiles on a map. Overlays are positio
 
 	{{ craft.googleMaps.groundOverlay('map', {
 		content: 'this is some test content',
-		url: '/images\/icons\/JAKonrath_WhiskeySour.jpg',
+		url: '/your/image/path.jpg',
 		options: {
 			opacity: 0.5,
 		},
