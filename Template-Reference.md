@@ -100,6 +100,20 @@ It's important to realize that the majority of the these tags are merely generat
 
 - **id** - Your map's id
 - **data** - A valid `GoogleMaps_MapDataModel`
+- **options** - A object of various options
+
+#### Complete Options Object
+
+	{
+		// Extend the bounds of the map to include all the map objects?
+		fitBounds: true,
+
+		// Should map markers be clustered?
+		clustering: false,
+
+		// An array to represent the icon size of marker icons. Ex: [32, 32]
+		iconSize: false
+	}
 
 ## Geocode
 
