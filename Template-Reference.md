@@ -111,8 +111,23 @@ It's important to realize that the majority of the these tags are merely generat
 		// Should map markers be clustered?
 		clustering: false,
 
-		// An array to represent the icon size of marker icons. Ex: [32, 32]
-		iconSize: false
+		// An object of marker options
+		markerOptions: {},
+
+		// An object of polygon options
+		polygonOptions: {},
+
+		// An object of polyline options
+		polylineOptions: {},
+
+		// An object of circle options
+		circleOptions: {},
+
+		// An object of ground overlay options
+		groundOverlayOptions: {},
+
+		// An object of marker options used on routes
+		routeMarkerOptions: {},
 	}
 
 ## Geocode
