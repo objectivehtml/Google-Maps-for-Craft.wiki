@@ -227,6 +227,7 @@ It's important to realize that the majority of the these tags are merely generat
 - **id** - An valid JavaScript variable name which will be used as a global variable to store the `GoogleMaps.Map` object.
 - **width** - The map's width. Can be pixel or percentage, but must be passed as a string.
 - **height** - The map's height. Can be pixel or percentage, but must be passed as a string.
+- **clustering** - A boolean property, defaults to `false` and tells the map to use marker clustering
 - **clusteringOptions** - A JSON object of various options to alter the appearance of marker clusters
 
 #### Marker Clustering Options
