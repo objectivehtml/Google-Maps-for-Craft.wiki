@@ -11,7 +11,7 @@ Note, when you want to sort by the proximity you must use the following format `
 	{% set params = {
 		address: query,
 		distance: 200,
-		unit: 'kilometers'
+		unit: 'miles'
 	} %}
 
 	{% set entries = craft.entries.map(params).order('map_distance asc') %}
